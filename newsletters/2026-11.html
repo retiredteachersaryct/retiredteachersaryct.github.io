@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NPMHLT1HVX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-NPMHLT1HVX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>November 2026 Newsletter — ARYCT</title>
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../images/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="../images/favicon-16.png" sizes="16x16">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #1c6e8c;
+      --olive: #808034;
+      --teal-light: #d3e9f0;
+      --white: #ffffff;
+      --text: #3a4a4f;
+      --accent-link: #B5533C;
+      --accent-warm: #8F6530;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--white);
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+    }
+
+    .top-bar {
+      background: var(--teal-light);
+      padding: 0.9rem 1.5rem;
+      text-align: center;
+    }
+
+    .top-bar a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 0.75rem;
+    }
+
+    .top-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .newsletter {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    .newsletter h1 {
+      font-family: 'Playfair Display', serif;
+      color: var(--teal);
+      font-size: clamp(1.6rem, 4vw, 2.25rem);
+      text-align: center;
+      margin: 0 0 0.5rem;
+    }
+
+    .newsletter .subtitle {
+      text-align: center;
+      color: var(--accent-warm);
+      font-weight: 600;
+      margin: 0 0 2rem;
+    }
+
+    .newsletter h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--teal);
+      font-size: 1.4rem;
+      margin: 0 0 0.75rem;
+      border-left: 5px solid var(--teal);
+      padding-left: 0.75rem;
+    }
+
+    .newsletter section {
+      margin-bottom: 2.25rem;
+    }
+
+    .newsletter ol {
+      line-height: 1.7;
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+    }
+
+    .newsletter ul.bullets {
+      line-height: 1.7;
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+    }
+
+    .newsletter p {
+      line-height: 1.7;
+      margin: 0 0 1rem;
+    }
+
+    .newsletter img {
+      max-width: 100%;
+      border-radius: 10px;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .photo-single {
+      margin: 0 0 1rem;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin: 0 0 1rem;
+    }
+
+    .photo-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .newsletter a {
+      color: var(--accent-link);
+      font-weight: 600;
+    }
+
+    .dates-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .dates-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--teal-light);
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    .dates-list li:last-child {
+      border-bottom: none;
+    }
+
+    .dates-list .date {
+      font-weight: 700;
+      color: var(--teal);
+      white-space: nowrap;
+    }
+
+    .highlight-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .memorial-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      margin-bottom: 1.25rem;
+    }
+
+    .memorial-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .memorial-box .name {
+      font-family: 'Playfair Display', serif;
+      color: var(--teal);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 0 0 0.25rem;
+    }
+
+    .memorial-box .dates {
+      color: var(--accent-warm);
+      font-weight: 600;
+      margin: 0 0 0.75rem;
+    }
+
+    .memorial-box img {
+      max-width: 160px;
+      margin: 0 0 1rem;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--accent-warm);
+      font-size: 0.95rem;
+      margin-top: 3rem;
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      cursor: default;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.5rem;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      font-size: 1.75rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (max-width: 480px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <a href="../index.html">&larr; Home</a>
+    <a href="index.html">All Newsletters</a>
+  </div>
+
+
+  <div class="newsletter">
+    <h1>ARYCT Newsletter — November 2026</h1>
+    <p class="subtitle">Christmas Is Around the Corner</p>
+
+    <img class="photo-single" src="../images/newsletters/2026-09/masthead.jpg" alt="Active Retired York Catholic Teachers banner" onclick="openLightbox(this)">
+    <img class="photo-single" src="../images/newsletters/2026-11/hello-november.jpg" alt="Hello November graphic" onclick="openLightbox(this)" style="max-width: 400px;">
+
+    <section>
+      <h2>Towards Reconciliation&hellip;</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/facilitators.jpg" alt="Facilitators and participants seated together at Laskay Hall" onclick="openLightbox(this)" style="max-width: 400px;">
+      <div class="photo-grid">
+        <img src="../images/newsletters/2026-11/blanket-exercise-circle.jpeg" alt="Participants seated around blankets laid out on the floor for the Blanket Exercise" onclick="openLightbox(this)">
+        <img src="../images/newsletters/2026-11/blanket-exercise-standing.jpeg" alt="Members in orange standing during the Blanket Exercise" onclick="openLightbox(this)">
+        <img src="../images/newsletters/2026-11/blanket-exercise-group.jpeg" alt="Participants moving among the blankets in Laskay Hall" onclick="openLightbox(this)">
+        <img src="../images/newsletters/2026-11/reflection-circle.jpg" alt="Participants seated in a large circle for reflection and discussion" onclick="openLightbox(this)">
+      </div>
+      <p>Mim Harder and Shannon Ulgiati led participants through a very profound history of our Indigenous People's experiences with Colonization. Laskay Hall in King City was the perfect venue for hosting, with an official Land Acknowledgement sign and Indigenous mural right outside the window.</p>
+      <p>Coffee from the Birch Bark Coffee Company was served along with Three Sister Soup and sandwiches for lunch. Each participant left with a "mug mat" (coaster) created by Dolores Zezima, made out of Indigenous-designed fabrics.</p>
+      <img class="photo-single" src="../images/newsletters/2026-11/cycle-of-care-donations.jpeg" alt="Gina Creta of Cycle of Care with bags of donated feminine hygiene products" onclick="openLightbox(this)" style="max-width: 320px;">
+      <p>Gina Creta from Cycle of Care was very pleased to accept donations of feminine hygiene products for Moontime Connections.</p>
+    </section>
+
+    <section>
+      <h2>Volunteers Needed — YCT Event in Vaughan</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/oecta-flag.jpg" alt="Ontario English Catholic Teachers Association flag" onclick="openLightbox(this)" style="max-width: 240px;">
+      <p>The ARYCT committee is requesting a few volunteers to join us at the registration desk to support a YCT event in Vaughan on <strong>Tues. Nov. 3 from 3:00 – 7:00</strong>. Please email <a href="mailto:retiredteachersaryct@gmail.com">retiredteachersaryct@gmail.com</a> with your commitment to volunteer for further details.</p>
+    </section>
+
+    <section>
+      <h2>It's Time&hellip; Christmas Fundraiser Lunch</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/christmas-fundraiser-lunch.jpg" alt="ARYCT 2026 Christmas Fundraiser Lunch supporting City Street Outreach. Stonehaven Banquet Hall, 63 Eric T Smith Way, Aurora. Wednesday, December 2, 2026, doors open at 11:30. Festive lunch buffet and cash bar. Tickets $50. Bring cash for raffle and 50/50. To register, e-transfer to retiredteachersaryct@gmail.com" onclick="openLightbox(this)">
+      <p><strong>Wednesday, December 2, 2026 — doors open at 11:30<br>
+      Stonehaven Banquet Hall, 63 Eric T Smith Way, Aurora</strong></p>
+      <p>Supporting City Street Outreach. Festive lunch buffet and cash bar. Tickets are $50 — bring cash for the raffle and 50/50.</p>
+      <p>Whether you are an individual or part of a group of 8, we welcome you! Last year this event sold out in two weeks. Act fast!</p>
+      <p>To register, e-transfer to <a href="mailto:retiredteachersaryct@gmail.com">retiredteachersaryct@gmail.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>Estate Planning Webinars</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/educators-financial-50.jpg" alt="Educators Financial Group 50 Years logo" onclick="openLightbox(this)" style="max-width: 300px;">
+      <p>As part of their Financial Literacy Month program, Educators Financial Group is offering two webinars on Estate Planning:</p>
+      <ul class="bullets">
+        <li><strong>Part 1: Estate Planning Basics: Protecting What Matters Most</strong><br>
+        Thurs. Nov. 12, 4:30 – 5:45 PM — <a href="https://register.gotowebinar.com/register/8888373292434703709?source=Web" target="_blank" rel="noopener">Register &rarr;</a></li>
+        <li><strong>Part 2: Advanced Estate Planning: Strategies for Wealth Transfer &amp; Legacy Building</strong><br>
+        Mon. Nov. 23, 4:30 – 5:45 PM — <a href="https://register.gotowebinar.com/register/572483177564868444?source=Web" target="_blank" rel="noopener">Register &rarr;</a></li>
+      </ul>
+      <p>Alana Gould (EFG) suggests watching these webinars with the entire household. Members are welcome to share the links with their adult children, since they should also be part of the conversation.</p>
+    </section>
+
+    <section>
+      <h2>Crafts &amp; Cheer Holiday Artisan Show</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/crafts-and-cheer.jpg" alt="6th Annual Crafts and Cheer Holiday Artisan Show: Saturday, November 14, 2026, 10 a.m. to 3 p.m., Royal Canadian Legion, 233 Centre St. E., Richmond Hill" onclick="openLightbox(this)">
+      <p><strong>Saturday, November 14, 2026, 10:00 a.m. – 3:00 p.m.<br>
+      Royal Canadian Legion, 233 Centre St. E., Richmond Hill</strong></p>
+      <p>Crafts made by ARYCT members will be sold at this event, with proceeds going to the City Street Outreach Christmas Drive. Drop by to say hello!</p>
+    </section>
+
+    <section>
+      <h2>Salvation Army Toy Drive</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/salvation-army-toy-drive.jpg" alt="The Salvation Army Toy Drive" onclick="openLightbox(this)" style="max-width: 360px;">
+      <p>The ARYCT Planning Team is looking for 5 volunteers to join them to create a full team of ten to sort toys on <strong>Wed. Dec. 9 from 9:00 – 1:00</strong> at the old LCBO in Aurora (14824 Yonge St.).</p>
+    </section>
+
+    <section>
+      <h2>Other Items That May Interest You</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/centerpiece-workshop.jpg" alt="Nobleton &amp; King City Garden Club Make and Take Christmas Centerpiece Workshop, December 6 at Laskay Hall, 2920 King Rd, 1 to 3 p.m." onclick="openLightbox(this)" style="max-width: 400px;">
+      <p><strong>Christmas Centerpiece Workshop — Sun. Dec. 6, 1:00 – 3:00 p.m.<br>
+      Laskay Hall, 2920 King Rd., King City</strong></p>
+      <p>Join the Nobleton &amp; King City Garden Club for their Make and Take workshop. Lil Tovey will guide us to create a Christmas centerpiece. Members $40.00, non-members $50.00 (HST and materials included). RSVP by Nov. 30 with payment to <a href="mailto:nobletonkingcitygardenclub@gmail.com">nobletonkingcitygardenclub@gmail.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>Calling All Bakers!</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/cookie-connection.jpeg" alt="Cookies for the Community — Happy Holidays, made with love" onclick="openLightbox(this)" style="max-width: 300px;">
+      <p>If you love to bake, this project is for you! Prepare a tin or two of cookies for a needy family or senior. Drop-off dates are <strong>Mon. Nov. 30, Mon. Dec. 7 and Mon. Dec. 14</strong>. Contact Gail Cheung at <a href="mailto:gailscheung@gmail.com">gailscheung@gmail.com</a> for further details.</p>
+    </section>
+
+    <section>
+      <h2>Milk Bag Weavers</h2>
+      <img class="photo-single" src="../images/newsletters/2026-10-2/milk-bag-mats.jpeg" alt="A stack of woven milk bag mats" onclick="openLightbox(this)">
+      <p><strong>Our Lady Queen of the World Church Basement</strong></p>
+      <p>Fall dates are as follows:</p>
+      <ul class="dates-list">
+        <li><span class="date">Mon. Nov. 16</span><span>9:30 – 11:00 (moved due to parish craft show)</span></li>
+        <li><span class="date">Mon. Dec. 7</span><span>9:30 – 11:00</span></li>
+      </ul>
+      <p>Winter dates will be on "first" Monday afternoons.</p>
+    </section>
+
+    <section>
+      <h2>Dates to Remember</h2>
+      <ul class="dates-list">
+        <li><span class="date">Sun. Nov. 1</span><span>RSVPs accepted for Christmas Luncheon</span></li>
+        <li><span class="date">Mon. Nov. 16</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Wed. Dec. 2</span><span>Christmas Fundraising Luncheon — Stonehaven Banquet Hall, Aurora</span></li>
+        <li><span class="date">Sun. Dec. 6</span><span>Creating a Christmas Centre Piece — Laskay Hall, King City</span></li>
+        <li><span class="date">Mon. Dec. 7</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Mon. Jan. 4</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Mon. Feb. 1</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Feb. TBD</span><span>Lunch at Mandarin, Vaughan</span></li>
+        <li><span class="date">Mon. Mar. 1</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Wed. Mar. 10</span><span>Irish Pub, Market Brewery, Newmarket</span></li>
+        <li><span class="date">Mon. Apr. 5</span><span>Milk Bag Weaving</span></li>
+        <li><span class="date">Wed. Apr. 28</span><span>Days of Mourning Recognition</span></li>
+        <li><span class="date">Mon. May 3</span><span>Milk Bag Weaving; Jeans and Jewels Fundraiser</span></li>
+        <li><span class="date">Mon. June 7</span><span>Milk Bag Weaving and Pot Luck Lunch; OECTA Retirement &amp; 25 Year Celebration</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Teacher Retirement Plan</h2>
+      <img class="photo-single" src="../images/newsletters/2026-11/teacher-retirement-plan.png" alt="A retired couple reviewing plans together at a laptop" onclick="openLightbox(this)" style="max-width: 300px;">
+      <p>Get peace of mind with 100 days of travel coverage and unlimited trips per year.</p>
+    </section>
+
+    <p class="footer-note">
+      Visit us on Facebook — Active Retired York Catholic Teachers<br>
+      Instagram: aryct11<br>
+      Website: <a href="https://retiredteachersaryct.github.io" target="_blank" rel="noopener">retiredteachersaryct.github.io</a><br>
+      Email us at <a href="mailto:retiredteachersaryct@gmail.com">retiredteachersaryct@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Close" onclick="closeLightbox()">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script>
+    function openLightbox(imgEl) {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      lightboxImg.src = imgEl.src;
+      lightboxImg.alt = imgEl.alt;
+      lightbox.classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
